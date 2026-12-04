@@ -58,3 +58,17 @@ body {
   color: #fff;
   border-bottom-color: #fff;
 }
+
+main {
+  animation: enter 700ms ease-out both;
+}
+
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }

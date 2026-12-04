@@ -50,6 +50,10 @@ body {
   margin-left: 1rem;
 }
 
+.body.bg-dark{
+  background-color: #28113d
+}
+
 .nav-masthead .active {
   color: #fff;
   border-bottom-color: #fff;

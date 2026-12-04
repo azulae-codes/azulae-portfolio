@@ -51,7 +51,7 @@ body {
 }
 
 body.bg-dark{
-  background-color: #28113d
+  background-color: #28113d !important
 }
 
 .nav-masthead .active {
